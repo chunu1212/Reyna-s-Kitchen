@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enjoy delicious and affordable biryani at Reyna’s Kitchen in Bhubaneswar. Loved by locals for great taste, good quantity, and pocket-friendly prices.">
+    <title>Reyna's Kitchen – Affordable Biryani Restaurant in Bhubaneswar</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Reyna's <span>Kitchen</span></a>
+            
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#location">Location</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:+919040016654" class="btn btn-secondary nav-call"><i class="fa-solid fa-phone"></i> +91 90400 16654</a>
+                <a href="#order" class="btn btn-primary nav-order">Order Food</a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay">
+        <button class="close-menu" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="mobile-nav-content">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#menu" class="mobile-link">Menu</a>
+            <a href="#reviews" class="mobile-link">Reviews</a>
+            <a href="#location" class="mobile-link">Location</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            
+            <div class="mobile-nav-actions">
+                <a href="tel:+919040016654" class="btn btn-secondary w-full mb-3"><i class="fa-solid fa-phone"></i> Call Now</a>
+                <a href="#order" class="btn btn-primary w-full">Order Food</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="trust-badge"><i class="fa-solid fa-star"></i> 4.2 Rating from 200+ Customers</span>
+                <h1 class="hero-title">Authentic Biryani.<br>Big Flavor.<br>Small Price.</h1>
+                <p class="hero-subtitle">Enjoy delicious biryani and comfort food at one of Bhubaneswar’s most loved affordable eateries.</p>
+                
+                <div class="hero-cta-group">
+                    <a href="#order" class="btn btn-primary btn-lg">Order Food <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="tel:+919040016654" class="btn btn-outline btn-lg"><i class="fa-solid fa-phone"></i> Call Now</a>
+                </div>
+
+                <div class="hero-features">
+                    <div class="feature-badge"><i class="fa-solid fa-check"></i> Affordable Pricing</div>
+                    <div class="feature-badge"><i class="fa-solid fa-check"></i> Generous Portions</div>
+                    <div class="feature-badge"><i class="fa-solid fa-check"></i> Loved by Locals</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container about-container">
+            <div class="about-image-wrapper reveal-left">
+                <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Delicious Biryani Spices and Preparation" class="about-img">
+                <div class="experience-badge">
+                    <span class="exp-number">100%</span>
+                    <span class="exp-text">Authentic<br>Taste</span>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <h2 class="section-title">A Local Favorite for Flavorful Biryani</h2>
+                <div class="title-underline"></div>
+                <p class="lead-text">Reyna’s Kitchen has become a popular spot in Bhubaneswar for people who love flavorful biryani without spending a lot.</p>
+                <p>Known for generous portions, authentic taste, and pocket-friendly pricing, the restaurant serves meals that satisfy both hunger and cravings.</p>
+                <p>Customers appreciate the balance of great taste, good quantity, and affordable pricing, making Reyna’s Kitchen a go-to choice for everyday dining and quick takeaway meals.</p>
+                <a href="#menu" class="btn btn-secondary mt-4">Explore Our Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Signature Dishes -->
+    <section class="menu section-padding bg-light" id="menu">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Our Menu</span>
+                <h2 class="section-title">Signature Dishes</h2>
+                <div class="title-underline center"></div>
+                <p class="section-desc">Discover our mouth-watering offerings made with fresh ingredients and aromatic spices.</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Dish Card 1 -->
+                <div class="dish-card reveal-up" style="transition-delay: 100ms;">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chicken Biryani" class="dish-img">
+                        <span class="dish-price">₹120</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Chicken Biryani</h3>
+                        <p class="dish-desc">Aromatic basmati rice cooked with tender chicken pieces and our secret blend of spices.</p>
+                        <a href="#order" class="btn btn-outline-primary btn-sm w-full">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- Dish Card 2 -->
+                <div class="dish-card reveal-up" style="transition-delay: 200ms;">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1628294895950-9805252327bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Egg Biryani" class="dish-img">
+                        <span class="dish-price">₹100</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Egg Biryani</h3>
+                        <p class="dish-desc">Flavorful biryani rice served with perfectly boiled and seasoned eggs.</p>
+                        <a href="#order" class="btn btn-outline-primary btn-sm w-full">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- Dish Card 3 -->
+                <div class="dish-card reveal-up" style="transition-delay: 300ms;">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Veg Biryani" class="dish-img">
+                        <span class="dish-price">₹90</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Veg Biryani</h3>
+                        <p class="dish-desc">A delightful vegetarian alternative packed with fresh vegetables and rich flavors.</p>
+                        <a href="#order" class="btn btn-outline-primary btn-sm w-full">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- Dish Card 4 -->
+                <div class="dish-card reveal-up" style="transition-delay: 400ms;">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chicken Curry Meals" class="dish-img">
+                        <span class="dish-price">₹150</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Chicken Curry Meals</h3>
+                        <p class="dish-desc">Homestyle chicken curry served with your choice of rice or roti, a hearty comforting meal.</p>
+                        <a href="#order" class="btn btn-outline-primary btn-sm w-full">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- Dish Card 5 -->
+                <div class="dish-card reveal-up" style="transition-delay: 500ms;">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1552590635-27c2c2128abf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Rice Combos" class="dish-img">
+                        <span class="dish-price">₹130</span>
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Rice Combos</h3>
+                        <p class="dish-desc">Affordable and filling combo meals featuring flavored rice and delicious side gravies.</p>
+                        <a href="#order" class="btn btn-outline-primary btn-sm w-full">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Why Choose Us -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <h2 class="section-title">Why Customers Love Reyna's Kitchen</h2>
+                <div class="title-underline center"></div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item reveal-up" style="transition-delay: 100ms;">
+                    <div class="feature-icon"><i class="fa-solid fa-wallet"></i></div>
+                    <h3 class="feature-title">Affordable Meals</h3>
+                    <p class="feature-desc">Pocket-friendly pricing making great food accessible to everyone.</p>
+                </div>
+                <div class="feature-item reveal-up" style="transition-delay: 200ms;">
+                    <div class="feature-icon"><i class="fa-solid fa-fire-burner"></i></div>
+                    <h3 class="feature-title">Rich Flavors</h3>
+                    <p class="feature-desc">Authentic spices and traditional cooking methods for the best taste.</p>
+                </div>
+                <div class="feature-item reveal-up" style="transition-delay: 300ms;">
+                    <div class="feature-icon"><i class="fa-solid fa-bowl-food"></i></div>
+                    <h3 class="feature-title">Good Portions</h3>
+                    <p class="feature-desc">Generous serving sizes that satisfy your hunger completely.</p>
+                </div>
+                <div class="feature-item reveal-up" style="transition-delay: 400ms;">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3 class="feature-title">Quick Service</h3>
+                    <p class="feature-desc">Fast preparation and delivery so you don't have to wait long.</p>
+                </div>
+                <div class="feature-item reveal-up" style="transition-delay: 500ms;">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3 class="feature-title">Trusted Quality</h3>
+                    <p class="feature-desc">Loved and trusted by hundreds of daily customers in Bhubaneswar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Reviews Section -->
+    <section class="reviews section-padding bg-light" id="reviews">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="title-underline center"></div>
+            </div>
+
+            <div class="ratings-overview reveal-up">
+                <div class="rating-badge google">
+                    <i class="fa-brands fa-google"></i>
+                    <div class="rating-info">
+                        <span class="score">4.2 <i class="fa-solid fa-star"></i></span>
+                        <span class="votes">224 reviews</span>
+                    </div>
+                </div>
+                <div class="rating-badge zomato">
+                    <span class="zomato-logo">Zomato</span>
+                    <div class="rating-info">
+                        <span class="score">4.1 <i class="fa-solid fa-star"></i></span>
+                        <span class="votes">541 votes</span>
+                    </div>
+                </div>
+                <div class="rating-badge swiggy">
+                    <span class="swiggy-logo">Swiggy</span>
+                    <div class="rating-info">
+                        <span class="score">3.8 <i class="fa-solid fa-star"></i></span>
+                        <span class="votes">1500+ votes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card reveal-up" style="transition-delay: 100ms;">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">“The quantity as well as quality is good compared to the price.”</p>
+                    <div class="reviewer">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <span class="name">Google Reviewer</span>
+                    </div>
+                </div>
+                
+                <div class="review-card reveal-up" style="transition-delay: 200ms;">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">“Most affordable and tastiest food which can beat restaurant food.”</p>
+                    <div class="reviewer">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <span class="name">Zomato Customer</span>
+                    </div>
+                </div>
+
+                <div class="review-card reveal-up" style="transition-delay: 300ms;">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="review-text">“Great food at good price. Tasty.”</p>
+                    <div class="reviewer">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <span class="name">Swiggy Customer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Order Online CTA -->
+    <section class="order-cta section-padding" id="order">
+        <div class="order-overlay"></div>
+        <div class="container text-center reveal-up relative z-10">
+            <h2 class="section-title text-white">Craving Biryani? Order Now</h2>
+            <p class="text-white mt-3 mb-8 text-lg">Get hot, fresh, and flavorful biryani delivered straight to your door or ready for pickup!</p>
+            
+            <div class="order-buttons">
+                <a href="#" class="btn btn-swiggy btn-lg">
+                    <svg class="btn-icon" viewBox="0 0 512 512" width="20" height="20" fill="currentColor">
+                        <path d="M256 0c-40.8 0-77.9 14.2-107.5 38.3C104.9 73 80.6 122.9 80.6 182.2c0 84.7 66.8 238.2 165.7 325 2.7 2.4 6 3.6 9.7 3.6s7-1.2 9.7-3.6c98.9-86.8 165.7-240.3 165.7-325 0-59.3-24.3-109.1-67.9-143.9C333.9 14.2 296.8 0 256 0zm0 274.3c-51.4 0-93.1-41.7-93.1-93.1S204.6 88.1 256 88.1s93.1 41.7 93.1 93.1-41.7 93.1-93.1 93.1z"/>
+                    </svg> Order on Swiggy
+                </a>
+                <a href="#" class="btn btn-zomato btn-lg">
+                    <svg class="btn-icon" viewBox="0 0 500 500" width="20" height="20" fill="currentColor">
+                        <path d="M366.5 125.7h-233c-15.6 0-30 8.3-37.8 21.8-7.8 13.5-7.8 30.1 0 43.6 7.8 13.5 22.2 21.8 37.8 21.8h83l-100.8 141c-8.7 12.2-9 28.5-1 41.1 8 12.6 22 19.8 37 19.8h232c15.6 0 30-8.3 37.8-21.8 7.8-13.5 7.8-30.1 0-43.6-7.8-13.5-22.2-21.8-37.8-21.8h-80l91-140c8.7-13.4 8.7-30.6.2-43.9-8.4-13.3-23-21.1-39-21.1z"/>
+                    </svg> Order on Zomato
+                </a>
+                <a href="tel:+919040016654" class="btn btn-primary btn-lg"><i class="fa-solid fa-phone"></i> Call to Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7 & 8. Location & Contact -->
+    <section class="contact-section section-padding" id="location">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <span class="section-subtitle">Visit Us</span>
+                    <h2 class="section-title">Location & Contact</h2>
+                    <div class="title-underline"></div>
+                    
+                    <div class="info-block mt-8">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-text">
+                            <h4>Address</h4>
+                            <p>Reyna's Kitchen<br>Kedar Gouri Vihar, BJB Nagar<br>Bhubaneswar, Odisha 751014, India</p>
+                            <a href="https://maps.google.com/?q=Reyna's+Kitchen+Bhubaneswar" target="_blank" class="btn btn-outline btn-sm mt-3">Get Directions</a>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919040016654" class="text-link">+91 90400 16654</a></p>
+                            <a href="tel:+919040016654" class="btn btn-primary btn-sm mt-3">Call Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-wrapper reveal-right">
+                    <!-- Embed Google Map Placeholder (Using iframe for realistic feel) -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3743.0858172901974!2d85.8365287!3d20.2552085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a19a71015c7e1ef%3A0xe5f9ff791f1a58df!2sBJB%20Nagar%2C%20Bhubaneswar%2C%20Odisha%20751014!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo text-white">Reyna's <span>Kitchen</span></a>
+                <p class="footer-desc mt-4">Serving flavorful and affordable biryani in Bhubaneswar. The perfect blend of authentic spices and generous portions.</p>
+                <div class="social-links mt-4">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 class="footer-heading">Contact Info</h4>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> Kedar Gouri Vihar, BJB Nagar, Bhubaneswar 751014</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 90400 16654</li>
+                    <li><i class="fa-solid fa-clock"></i> 11:00 AM - 10:30 PM</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2023 Reyna's Kitchen. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="tel:+919040016654" class="sticky-btn call"><i class="fa-solid fa-phone"></i> Call</a>
+        <a href="#order" class="sticky-btn order"><i class="fa-solid fa-bag-shopping"></i> Order</a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
